@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viswanath Velamuri · Atmospheric Chemistry &amp; Air Quality</title>
+<meta name="claude:search" content="A personal academic website for an atmospheric chemistry and air-quality researcher, ready to host on GitHub Pages. It covers research threads, publications, talks, experience, skills and awards with a sticky section menu. The hero is an illustrated sky over a city skyline with a glowing emissions grid and rising haze.">
+<meta name="description" content="Viswanath Velamuri, PhD candidate at IIT Delhi. Variable-resolution chemical transport modelling (MUSICA/CESM, WRF-Chem), dust and transboundary attribution, and emission inventories for India.">
+<meta property="og:title" content="Viswanath Velamuri · Atmospheric Chemistry &amp; Air Quality">
+<meta property="og:description" content="Chemical transport modelling, emission inventories and air-quality attribution for South Asia.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d3f86'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='%23fff' text-anchor='middle'%3EVV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1420);--ink:light-dark(#0f1b2b,#e8eef6);--mute:light-dark(#526173,#9fb0c4);--sky:light-dark(#1f6fd1,#7fb2f0);--deep:#0d3f86;--zone:light-dark(#f2f6fc,#111f31);--line:light-dark(#d9e3ef,#22344b);--hot:#e4572e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.12;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:22px}
+a{color:var(--sky)}
+.wrap{max-width:1140px;margin:0 auto}
+.band{padding:clamp(40px,6vw,80px) max(5vw,18px)}
+.alt{background:var(--zone);border-block:1px solid var(--line)}
+.kicker{font:600 13px/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--hot);margin-bottom:10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,18px);overflow-x:auto}
+nav .me{font:700 17px "Space Grotesk",sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap;margin-right:auto}
+nav a.l{color:var(--mute);text-decoration:none;font-size:15px;font-weight:500;white-space:nowrap}
+nav a.l:hover{color:var(--ink)}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(180deg,#0a3270 0%,#1f6fd1 48%,#8fb9e8 82%,#f3c9a8 100%);color:#fff;overflow:hidden}
+.hero svg{position:absolute;inset:auto 0 0 0;width:100%;height:58%}
+.hero .wrap{position:relative;padding:clamp(48px,7vw,96px) max(5vw,18px) clamp(220px,28vw,330px)}
+.hero h1{font-size:clamp(42px,7vw,80px);letter-spacing:-.02em}
+.hero .role{font-size:clamp(18px,2.1vw,22px);margin:16px 0 6px;max-width:46ch}
+.hero .where{opacity:.85;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.5);color:#fff;text-decoration:none;font-weight:600;font-size:15px;backdrop-filter:blur(4px)}
+.btn.main{background:#fff;color:var(--deep);border-color:#fff}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.plume{animation:rise 9s ease-in-out infinite}
+@keyframes rise{0%,100%{opacity:.55;transform:translateY(0)}50%{opacity:.85;transform:translateY(-10px)}}
+
+/* facts */
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.fact b{display:block;font:700 clamp(30px,4vw,44px)/1 "Space Grotesk",sans-serif;color:var(--sky);margin-bottom:6px}
+.fact span{color:var(--mute);font-size:15px}
+@media(max-width:720px){.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* about */
+.cols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+.lead{font-size:18px;max-width:64ch;margin:0 0 16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tags span{padding:6px 12px;border-radius:999px;background:var(--zone);border:1px solid var(--line);font-size:14px}
+.side{background:var(--zone);border:1px solid var(--line);border-radius:16px;padding:24px}
+.side h3{font-size:18px;margin-bottom:12px}
+.side ul{margin:0;padding-left:18px}
+.side li{margin-bottom:8px}
+
+/* projects */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media(max-width:800px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:26px}
+.card .n{font:700 14px "Space Grotesk",sans-serif;color:var(--hot)}
+.card h3{font-size:21px;margin:6px 0 12px}
+.card ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.card li{margin-bottom:8px}
+.card li b{color:var(--ink);font-weight:600}
+
+/* pubs */
+.pubs{list-style:none;margin:0;padding:0;counter-reset:p}
+.pubs li{counter-increment:p;position:relative;padding:18px 0 18px 46px;border-bottom:1px solid var(--line)}
+.pubs li::before{content:counter(p);position:absolute;left:0;top:18px;width:30px;height:30px;border-radius:50%;background:var(--zone);border:1px solid var(--line);display:grid;place-items:center;font:600 14px "Space Grotesk",sans-serif;color:var(--sky)}
+.pubs .t{font-weight:600;display:block;margin-bottom:4px}
+.pubs .a{color:var(--mute);font-size:15px}
+.pubs .j{font-style:italic}
+.pubs .s{display:inline-block;margin-left:6px;padding:1px 9px;border-radius:999px;font-size:12px;font-weight:600;background:color-mix(in srgb,var(--hot) 14%,transparent);color:var(--hot);vertical-align:2px}
+h3.sub{font-size:20px;margin:36px 0 6px}
+.talks{margin:0;padding:0;list-style:none}
+.talks li{padding:12px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px}
+.talks .y{font:600 14px "Space Grotesk",sans-serif;color:var(--hot)}
+@media(max-width:560px){.talks li{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+/* timeline */
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 26px 24px}
+.tl li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--hot)}
+.tl h3{font-size:18px}
+.tl .d{color:var(--mute);font-size:14px}
+.tl p{margin:4px 0 0;font-size:15px;color:var(--mute)}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.skills div{border-top:3px solid var(--sky);padding-top:14px}
+.skills h3{font-size:17px;margin-bottom:8px}
+.skills p{margin:0;font-size:15px;color:var(--mute)}
+
+/* awards */
+.aw{list-style:none;padding:0;margin:0}
+.aw li{display:flex;gap:16px;align-items:baseline;border-bottom:1px solid var(--line);padding:12px 0}
+.aw .y{font:700 16px "Space Grotesk",sans-serif;color:var(--hot);flex:none;width:3.2em}
+
+/* contact */
+.contact{background:var(--deep);color:#fff}
+.contact h2{color:#fff}
+.contact p{max-width:60ch;font-size:18px;opacity:.92}
+.contact a{color:#fff}
+footer{padding:22px max(5vw,18px);font-size:13px;color:var(--mute);text-align:center}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sections">
+  <div class="wrap">
+    <a class="me" href="#top">V. Velamuri</a>
+    <a class="l" href="#research">Research</a>
+    <a class="l" href="#projects">Projects</a>
+    <a class="l" href="#publications">Publications</a>
+    <a class="l" href="#experience">Experience</a>
+    <a class="l" href="#skills">Skills</a>
+    <a class="l" href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <h1>Viswanath Velamuri</h1>
+    <p class="role">I model how emissions become air pollution, from stack-level inventories to variable-resolution global chemistry runs over South Asia.</p>
+    <p class="where">PhD candidate · Civil &amp; Environmental Engineering · IIT Delhi · working with NSF NCAR collaborators</p>
+    <div class="btns">
+      <a class="btn main" href="mailto:viswanath.velamuri1@gmail.com">Email me</a>
+      <a class="btn" href="https://scholar.google.com/citations?user=DkNGRmMAAAAJ&amp;hl=en" rel="noopener">Google Scholar</a>
+      <a class="btn" href="https://orcid.org/0009-0005-9178-4211" rel="noopener">ORCID</a>
+      <a class="btn" href="https://www.linkedin.com/in/viswanath-velamuri-51b81272/" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+  <svg viewBox="0 0 1200 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <radialGradient id="pl" cx=".5" cy="1" r=".9"><stop offset="0" stop-color="#e4572e" stop-opacity=".55"/><stop offset=".6" stop-color="#f29e6b" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fbe3cf" stop-opacity=".5"/></linearGradient>
+      <linearGradient id="bld" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a4d78"/><stop offset="1" stop-color="#132c4d"/></linearGradient>
+    </defs>
+    <g class="plume"><ellipse cx="300" cy="250" rx="190" ry="170" fill="url(#pl)"/><ellipse cx="760" cy="240" rx="230" ry="190" fill="url(#pl)"/><ellipse cx="1080" cy="260" rx="160" ry="150" fill="url(#pl)"/></g>
+    <rect y="120" width="1200" height="240" fill="url(#haze)"/>
+    <path d="M0 268 L40 268 40 228 70 228 70 250 110 250 110 200 150 200 150 240 180 240 180 214 214 214 214 258 260 258 260 170 276 160 292 170 292 250 330 250 330 222 372 222 372 262 420 262 420 236 452 236 452 190 470 190 470 248 520 248 520 214 560 214 560 258 600 258 600 150 612 140 624 150 624 254 670 254 670 222 712 222 712 196 750 196 750 250 800 250 800 230 840 230 840 180 880 180 880 248 920 248 920 216 960 216 960 256 1000 256 1000 206 1040 206 1040 244 1090 244 1090 222 1130 222 1130 260 1200 260 1200 300 0 300Z" fill="url(#bld)"/>
+    <rect x="596" y="96" width="32" height="56" fill="#1a3a62"/><rect x="590" y="88" width="44" height="10" rx="2" fill="#e4572e"/>
+    <g id="grid"></g>
+  </svg>
+</header>
+
+<section class="band alt facts" aria-label="At a glance">
+  <div class="wrap">
+    <div class="fact"><b>~14 km</b><span>Refined MUSICA mesh over India, inside a global model</span></div>
+    <div class="fact"><b>131</b><span>Cities evaluated under India's National Clean Air Programme</span></div>
+    <div class="fact"><b>3 + 4</b><span>Published papers + manuscripts under review or preprinted</span></div>
+    <div class="fact"><b>10.0</b><span>PhD coursework CGPA, IIT Delhi</span></div>
+  </div>
+</section>
+
+<section class="band" id="research">
+  <div class="wrap cols">
+    <div>
+      <div class="kicker">Research</div>
+      <h2>What I work on</h2>
+      <p class="lead">I develop and evaluate chemistry and aerosol processes in chemical transport models across scales. My PhD runs a variable-resolution MUSICAv0 / CESM3 configuration that zooms from a global ~111 km grid to ~14 km over India, so transboundary transport and local sources can be separated in one consistent model.</p>
+      <p class="lead">Alongside the modelling, I build the inputs: bottom-up, gridded emission inventories for India, including process-specific industrial emission factors derived from continuous stack monitoring (OCEMS) across hundreds of stacks.</p>
+      <p class="lead">Looking ahead, I'm interested in smoke–urban ozone chemistry: how aged wildland and wildland–urban interface smoke changes ozone and photolysis in downwind cities.</p>
+      <div class="tags"><span>MUSICA / CESM3 CAM-chem</span><span>WRF-Chem</span><span>Dust emission physics</span><span>Nitrate &amp; aerosol thermodynamics</span><span>Transboundary attribution</span><span>Emission inventories</span><span>Source apportionment (PMF)</span><span>Smoke &amp; ozone</span></div>
+    </div>
+    <aside class="side">
+      <h3>Education</h3>
+      <ul>
+        <li><b>Ph.D.</b>, Civil &amp; Environmental Engineering, IIT Delhi (2023 – expected 2027). <i>Advancing NCAP v2: Gridded Emission Inventories and MUSICA Simulations.</i> Advisors: Prof. Sri Harsha Kota, Prof. Mukesh Khare.</li>
+        <li><b>M.Tech.</b>, Environmental Engineering &amp; Management, IIT Delhi (2017). Thesis on retrieving PM2.5 from sun-photometer AOD over Delhi.</li>
+        <li><b>B.Tech.</b>, Civil Engineering, NIT Calicut (2015).</li>
+      </ul>
+      <h3 style="margin-top:20px">Open to</h3>
+      <p style="margin:0">Postdoctoral roles in atmospheric chemistry and air-quality modelling from 2027.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="band alt" id="projects">
+  <div class="wrap">
+    <div class="kicker">Projects</div>
+    <h2>Current research threads</h2>
+    <div class="grid">
+      <article class="card">
+        <div class="n">01</div>
+        <h3>Variable-resolution modelling of South Asia</h3>
+        <ul>
+          <li>MUSICAv0 case on NSF NCAR Derecho: ne30 global mesh refined to ne30x8 over India; MOZART-TS1, MAM5, 58 levels, ERA5 nudging.</li>
+          <li>Derived simulation cost from CESM timing profiles (2,048 cores, ~16,000 core-hours per month), <b>correcting the allocation estimate by 1.8×</b>.</li>
+          <li>Seasonal PM2.5 evaluated against CPCB monitors in 25 cities; all months meet standard performance criteria.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="n">02</div>
+        <h3>Transboundary and dust attribution</h3>
+        <ul>
+          <li>Paired brute-force experiment matrix with identical nudged meteorology, plus a parallel WRF-Chem setup to test model dependence.</li>
+          <li>Moved dust to the Leung et al. (2023) scheme and <b>wrote a Fortran SourceMod</b> masking dust emission by source region on the unstructured mesh.</li>
+          <li>Dust supplies <b>57% of April city PM2.5</b> and 50% of Thar AOD; emission tightly coupled to surface wind (r = 0.92).</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="n">03</div>
+        <h3>Nitrate and aerosol diagnostics</h3>
+        <ul>
+          <li>Found that the MAM5 build carries no nitrate or ammonium aerosol and stores sulfate as ammonium bisulfate.</li>
+          <li>Rewrote PM2.5 diagnostics to integrate lognormal modes below 2.5 µm species by species.</li>
+          <li>Working toward a nitrate-capable MAM4–MOSAIC configuration, checked against offline thermodynamic estimates.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="n">04</div>
+        <h3>Emissions for models</h3>
+        <ul>
+          <li>Process-specific industrial emission factors from OCEMS data; default global factors <b>materially bias national estimates</b>.</li>
+          <li>High-resolution multi-sector gridded inventory for India: residential, road transport, energy, industry.</li>
+          <li>Emission inputs and evaluation for a Princeton-led WRF-Chem source-attribution study (ACP, 2026).</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="publications">
+  <div class="wrap">
+    <div class="kicker">Publications</div>
+    <h2>Peer-reviewed</h2>
+    <ol class="pubs">
+      <li><span class="t">Surface PM2.5 air pollution in 2022 India: emission updates, WRF-Chem model evaluation, and source attribution</span><span class="a">Zhou, M., Mauzerall, D. L., <b>Velamuri, V.</b>, Kota, S. H., Nambiar, M., &amp; Xie, Y. (2026). <span class="j">Atmospheric Chemistry and Physics</span>, 26, 10533–10556. <a href="https://doi.org/10.5194/acp-26-10533-2026" rel="noopener">doi</a></span></li>
+      <li><span class="t">Gridded tailpipe emissions from India's road transport sector in 2021: insights and hotspots</span><span class="a"><b>Velamuri, V.</b>, Khare, M., &amp; Kota, S. H. (2025). <span class="j">Lecture Notes in Civil Engineering</span>, vol. 732, 199–212. Springer. <a href="https://doi.org/10.1007/978-981-95-1442-7_16" rel="noopener">doi</a></span></li>
+      <li><span class="t">India leads in emission intensity per GDP: insights from the gridded emission inventory for residential, road transport, and energy sectors</span><span class="a"><b>Velamuri, V.</b>, Nayak, D. K., Sharma, S., et al., &amp; Kota, S. H. (2024). <span class="j">Journal of Environmental Sciences</span>. <a href="https://doi.org/10.1016/j.jes.2024.10.015" rel="noopener">doi</a></span></li>
+    </ol>
+
+    <h3 class="sub">Under review and preprints</h3>
+    <ol class="pubs" style="counter-reset:p 3">
+      <li><span class="t">Regional cost-benefit assessment of sulfur emission control in India's coal-fired power sector<span class="s">In review</span></span><span class="a">Lakshmi, S., <b>Velamuri, V.</b>, Thirunagari, B. K., Zhou, M., Mauzerall, D. L., &amp; Kota, S. H. <span class="j">Environmental Science &amp; Technology</span>.</span></li>
+      <li><span class="t">Process-specific emission factors substantially alter industrial emission estimates in India: evidence from an OCEMS-derived inventory<span class="s">In review</span></span><span class="a"><b>Velamuri, V.</b>, Lakshmi, S., Khare, M., &amp; Kota, S. H. <span class="j">Journal of Cleaner Production</span>.</span></li>
+      <li><span class="t">Cleaner fuels or cleaner combustion? Separating energy-transition and abatement contributions to air-pollutant decoupling in seven major economies<span class="s">In review</span></span><span class="a"><b>Velamuri, V.</b>, &amp; Kota, S. H. <span class="j">Journal of Environmental Management</span>.</span></li>
+      <li><span class="t">Geopolitical energy shock triggers rural aerosol resurgence: evidence from India's 2026 LPG crisis<span class="s">Preprint</span></span><span class="a"><b>Velamuri, V.</b>, &amp; Kota, S. H. (2026). Research Square. <a href="https://doi.org/10.21203/rs.3.rs-10365091/v1" rel="noopener">doi</a></span></li>
+    </ol>
+
+    <h3 class="sub">Selected talks and posters</h3>
+    <ul class="talks">
+      <li><span class="y">AGU 2026</span><span>Quantifying transboundary transport and mineral-dust contributions to Indian PM2.5 with a controlled MUSICAv0–WRF-Chem multi-scale experiment (poster A21I-0234)</span></li>
+      <li><span class="y">AOGS 2026</span><span>Urban-scale air quality simulation over India in 2022 using MUSICA · Fukuoka, Japan</span></li>
+      <li><span class="y">AOGS 2026</span><span>A CEMS-based multi-sector emission inventory for industrial air pollution in India · Fukuoka, Japan</span></li>
+      <li><span class="y">AGU 2024</span><span>Evaluating the performance of MUSICAv0 and WRF-Chem in simulating air quality over Delhi, India</span></li>
+      <li><span class="y">AGU 2024</span><span>Scenario analysis of PM2.5 emissions in the Indian transport sector</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band alt" id="experience">
+  <div class="wrap cols">
+    <div>
+      <div class="kicker">Experience</div>
+      <h2>Path so far</h2>
+      <ul class="tl">
+        <li><h3>Doctoral Researcher, IIT Delhi</h3><span class="d">Jul 2023 – present</span><p>Variable-resolution MUSICA modelling, dust and transboundary attribution, and emission inventories, with NSF NCAR collaborators.</p></li>
+        <li><h3>Field Campaign Lead Sampler, Delhi PM2.5 Characterisation</h3><span class="d">Oct 2025 – present</span><p>Paired day/night sampling at two sites; PMF 5.0 source apportionment of a 54-species dataset with bootstrap and displacement error analysis.</p></li>
+        <li><h3>Project Scientist, NCAP 2.0, IIT Delhi</h3><span class="d">Nov 2022 – Jun 2023</span><p>Technical evaluation of India's National Clean Air Programme across 131 non-attainment cities.</p></li>
+        <li><h3>Faculty, Political Science &amp; International Relations</h3><span class="d">Jun 2019 – Sep 2022</span><p>Taught and mentored 500+ Civil Services candidates at CSB IAS Academy and RC Reddy Study Circle.</p></li>
+        <li><h3>Project Scientist, SENSurAIR, IIT Delhi</h3><span class="d">Sep 2018 – Apr 2019</span><p>Developed low-cost particulate sensors and their field calibration against reference instruments.</p></li>
+      </ul>
+    </div>
+    <div>
+      <div class="kicker">Recognition</div>
+      <h2>Awards</h2>
+      <ul class="aw">
+        <li><span class="y">2026</span>Prof. Amiya Basu Award, Dept. of Civil &amp; Environmental Engineering, IIT Delhi</li>
+        <li><span class="y">2026</span>Best Poster Award, National Conclave on Nutrition and Climate Goals</li>
+        <li><span class="y">2024</span>Best Paper Award, ICEST</li>
+        <li><span class="y">2022</span>UPSC Civil Services Examination, final interview stage (99.66th percentile)</li>
+        <li><span class="y">2015</span>GATE All India Rank 144</li>
+      </ul>
+      <div class="kicker" style="margin-top:36px">Teaching &amp; service</div>
+      <ul class="aw">
+        <li><span class="y">TA</span>Environmental Quality Modelling, Air Quality Modelling, Air Pollution Lab (IIT Delhi, 2023 – present)</li>
+        <li><span class="y">15</span>Master's and undergraduate students mentored on inventory and modelling projects</li>
+        <li><span class="y">2019</span>Lead coordinator, international workshop "Tackling the Challenges of Urban Air Pollution", New Delhi</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="skills">
+  <div class="wrap">
+    <div class="kicker">Toolkit</div>
+    <h2>Technical skills</h2>
+    <div class="skills">
+      <div><h3>Chemical transport models</h3><p>MUSICA / MUSICAv0, CESM3–CAM-chem (SE variable-resolution meshes, MOZART-TS1, MAM4/MAM5, SourceMods, nudging), WRF-Chem, WRF, GEOS-Chem, HYSPLIT, AERMOD.</p></div>
+      <div><h3>Programming</h3><p>Python (xarray, NumPy, pandas), Fortran (CESM/CAM source modification), R, NCL/NCO, Linux/bash, Git.</p></div>
+      <div><h3>High-performance computing</h3><p>NSF NCAR Derecho; CESM case setup, PE layout and timing-profile analysis; batch workflows.</p></div>
+      <div><h3>Evaluation &amp; data</h3><p>MFB, MFE, NMB, R; CPCB/CAAQMS, OCEMS, AERONET, MODIS/VIIRS AOD, TROPOMI, MOPITT, ERA5; EPA PMF 5.0.</p></div>
+      <div><h3>Geospatial</h3><p>netCDF post-processing, gridding and regridding; ArcGIS, QGIS, Google Earth Engine.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p>I'm happy to talk about collaborations, postdoctoral opportunities, or anything on air quality over South Asia.</p>
+    <div class="btns" style="margin-top:22px">
+      <a class="btn main" href="mailto:viswanath.velamuri1@gmail.com">viswanath.velamuri1@gmail.com</a>
+      <a class="btn" href="https://scholar.google.com/citations?user=DkNGRmMAAAAJ&amp;hl=en" rel="noopener">Google Scholar</a>
+      <a class="btn" href="https://orcid.org/0009-0005-9178-4211" rel="noopener">ORCID</a>
+      <a class="btn" href="https://www.linkedin.com/in/viswanath-velamuri-51b81272/" rel="noopener">LinkedIn</a>
+    </div>
+    <p style="margin-top:22px;font-size:15px;opacity:.8">New Delhi, India</p>
+  </div>
+</section>
+
+<footer>© <span id="yr">2026</span> Viswanath Velamuri · Atmospheric chemistry &amp; air quality · IIT Delhi</footer>
+
+<script>
+(function(){
+  var g=document.getElementById('grid');
+  var cols=['#fde2b5','#f9b97a','#f08a4b','#e4572e','#b8321b'],s='';
+  for(var r=0;r<3;r++)for(var c=0;c<40;c++){
+    var v=Math.abs(Math.sin(c*.55+r*1.3)*Math.cos(c*.21))+((c>8&&c<14)||(c>22&&c<30)?.45:0);
+    var k=Math.min(4,Math.floor(v*3.2));
+    s+='<rect x="'+(c*30+1)+'" y="'+(301+r*20)+'" width="28" height="18" rx="2" fill="'+cols[k]+'" opacity="'+(.55+k*.1)+'"/>';
+  }
+  g.innerHTML=s;
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
