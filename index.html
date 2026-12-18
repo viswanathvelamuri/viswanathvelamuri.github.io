@@ -199,7 +199,6 @@ footer{padding:22px max(5vw,18px);font-size:13px;color:var(--mute);text-align:ce
         <h3>Variable-resolution modelling of South Asia</h3>
         <ul>
           <li>MUSICAv0 case on NSF NCAR Derecho: ne30 global mesh refined to ne30x8 over India; MOZART-TS1, MAM5, 58 levels, ERA5 nudging.</li>
-          <li>Derived simulation cost from CESM timing profiles (2,048 cores, ~16,000 core-hours per month), <b>correcting the allocation estimate by 1.8×</b>.</li>
           <li>Seasonal PM2.5 evaluated against CPCB monitors in 25 cities; all months meet standard performance criteria.</li>
         </ul>
       </article>
@@ -209,7 +208,6 @@ footer{padding:22px max(5vw,18px);font-size:13px;color:var(--mute);text-align:ce
         <ul>
           <li>Paired brute-force experiment matrix with identical nudged meteorology, plus a parallel WRF-Chem setup to test model dependence.</li>
           <li>Moved dust to the Leung et al. (2023) scheme and <b>wrote a Fortran SourceMod</b> masking dust emission by source region on the unstructured mesh.</li>
-          <li>Dust supplies <b>57% of April city PM2.5</b> and 50% of Thar AOD; emission tightly coupled to surface wind (r = 0.92).</li>
         </ul>
       </article>
       <article class="card">
@@ -217,7 +215,6 @@ footer{padding:22px max(5vw,18px);font-size:13px;color:var(--mute);text-align:ce
         <h3>Nitrate and aerosol diagnostics</h3>
         <ul>
           <li>Found that the MAM5 build carries no nitrate or ammonium aerosol and stores sulfate as ammonium bisulfate.</li>
-          <li>Rewrote PM2.5 diagnostics to integrate lognormal modes below 2.5 µm species by species.</li>
           <li>Working toward a nitrate-capable MAM4–MOSAIC configuration, checked against offline thermodynamic estimates.</li>
         </ul>
       </article>
@@ -227,7 +224,6 @@ footer{padding:22px max(5vw,18px);font-size:13px;color:var(--mute);text-align:ce
         <ul>
           <li>Process-specific industrial emission factors from OCEMS data; default global factors <b>materially bias national estimates</b>.</li>
           <li>High-resolution multi-sector gridded inventory for India: residential, road transport, energy, industry.</li>
-          <li>Emission inputs and evaluation for a Princeton-led WRF-Chem source-attribution study (ACP, 2026).</li>
         </ul>
       </article>
     </div>
